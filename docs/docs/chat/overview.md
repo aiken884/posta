@@ -8,13 +8,15 @@ import ThemedImage from '@theme/ThemedImage';
 
 # Live Chat
 
-Live chat puts a chat button on your website. Visitors write to you, and your workspace's members answer them in real time from the **Chat** page of the dashboard. Every chat runs through the same spam filters, workspace roles and notifications as the rest of your workspace.
+Live chat puts a chat button on your website. Visitors write to you, and your workspace's members answer them in real time from **Chat → Conversations** in the dashboard. Every chat runs through the same spam filters, workspace roles and notifications as the rest of your workspace.
 
 Live chat is off by default. Turn it on with:
 
 ```bash
 POSTA_CHAT_ENABLED=true
 ```
+
+If you run a separate worker, set it there too. The worker sends the follow-up emails to visitors who have left, the alerts to your team and the chat webhooks. Without the setting, chats work on the page but none of these go out.
 
 ## Create a widget
 
@@ -258,7 +260,7 @@ The email links back to the page with the chat open; the same browser picks the 
 
 ## Answering chats
 
-The **Chat** page lists conversations under **Open**, **Mine**, **Unassigned** and **Closed**. New chats appear at once, with a notification in the dashboard. When no agent is online, owners and admins get an email instead. A visitor's message that waits more than five minutes (`POSTA_CHAT_UNANSWERED_MINUTES`) emails the assignee, or the owners and admins if nobody is assigned, at most once an hour per conversation. Each member can turn these emails off under **Settings → Notifications → Live chat**.
+**Chat → Conversations** lists conversations under **Open**, **Mine**, **Unassigned** and **Closed**. New chats appear at once, with a notification in the dashboard. When no agent is online, owners and admins get an email instead. A visitor's message that waits more than five minutes (`POSTA_CHAT_UNANSWERED_MINUTES`) emails the assignee, or the owners and admins if nobody is assigned, at most once an hour per conversation. Each member can turn these emails off under **Settings → Notifications → Live chat**.
 
 Both sides see when the other is typing, and visitors see **Seen** once an agent has read their message.
 

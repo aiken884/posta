@@ -90,7 +90,8 @@ both check the page's origin against each form's or widget's allowlist.
 `/api/v1/f/{key}`. The server scores each submission for spam and stores it:
 contact messages land in the shared inbox, while surveys, registrations and
 signups are kept as responses and summarised per question. Notifications, replies
-and webhooks go out through the worker. Enable with `POSTA_MESSAGES_ENABLED`.
+and webhooks go out through the worker. Enable with `POSTA_MESSAGES_ENABLED`, on
+the servers and the worker.
 
 See [Web forms](/docs/messages/overview).
 
@@ -101,7 +102,8 @@ Visitors and agents follow a conversation over server-sent events. Any server ca
 hold the stream: messages, typing and presence travel between servers through
 Redis pub/sub, so a visitor connected to one replica sees an agent typing on
 another. Replies to visitors who have left, and alerts about visitors waiting for
-an answer, are emailed by the worker. Enable with `POSTA_CHAT_ENABLED`.
+an answer, are emailed by the worker. Enable with `POSTA_CHAT_ENABLED`, on the servers and
+the worker.
 
 Each server holds at most `POSTA_CHAT_MAX_STREAMS` open streams; over it, widgets
 fall back to polling. A reverse proxy in front of Posta must not buffer the stream

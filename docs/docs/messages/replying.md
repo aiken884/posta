@@ -20,7 +20,9 @@ Open a message and write your reply. Posta sends it through the normal email pip
 
 - the workspace suppression list applies
 - plan rate limits apply
-- delivery status, opens, clicks, and bounces appear in the email log, linked to the reply
+- delivery status and bounces appear in the email log, linked to the reply
+
+Opens and clicks are not recorded for replies: Posta [tracks them](../tracking/overview.md) for campaigns only.
 
 The reply is recorded on the thread with its `email_uuid`, so there is no second delivery state machine to keep in sync.
 

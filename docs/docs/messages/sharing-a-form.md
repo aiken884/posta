@@ -6,7 +6,7 @@ description: Share a form with a link, control when it accepts responses, and se
 
 # Sharing a Form
 
-Every form has a **share link**: a page Posta hosts at `https://posta.example.com/f/YOUR_PUBLIC_KEY`. Send it by email, post it in a chat, or put it behind a QR code. Nobody needs a website. You find it at the top of the form's **Embed** tab.
+Every form has a **share link**: a page Posta hosts at `https://posta.example.com/f/YOUR_PUBLIC_KEY`. Send it by email, post it in a chat, or put it behind a QR code. Nobody needs a website. You find it at the top of the form's **Share & embed** tab.
 
 The page shows the form's name and description, then the form itself, through the same [widget](./embedding.md#website-widget) you can embed on a website. Submissions arrive in the inbox like any other, with the same spam protection.
 

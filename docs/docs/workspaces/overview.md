@@ -156,7 +156,7 @@ Request body:
 
 Give the workspace a `name` as you would write it. Posta keeps it as the `display_name` and derives the identifier from it: `Acme Inc` is saved as `acme-inc`, up to 63 lowercase letters, digits and hyphens, unique on the platform. A name cannot change after creation; to use another, create a new workspace. `default_language` defaults to `en`. The caller becomes the workspace **owner**.
 
-`seed_defaults` controls whether the new workspace starts with content: a welcome template in English, French and German, a default stylesheet, and the matching languages. It defaults to `true`, so omitting it gives you a workspace you can send from immediately. Send `false` when you intend to populate the workspace from an [export](../gdpr/data-export-import.md) or the API and do not want the starter template in the way.
+`seed_defaults` controls whether the new workspace starts with content: the [starter templates](../templates/overview.md#starter-templates) in English, French and German, a default stylesheet, the matching languages, and the [example forms](../messages/creating-a-form.md#example-forms). It defaults to `true`, so omitting it gives you a workspace you can send from immediately. Send `false` when you intend to populate the workspace from an [export](../gdpr/data-export-import.md) or the API and do not want the starter content in the way.
 
 Seeding is best effort and runs after the workspace exists, so a workspace is never left uncreated because its starter content failed.
 

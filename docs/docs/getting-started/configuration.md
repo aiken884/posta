@@ -184,7 +184,7 @@ Where email attachments are stored. Leave `POSTA_BLOB_PROVIDER` empty to disable
 
 | Variable | Default | Description |
 |----------|---------|-------------|
-| `POSTA_MESSAGES_ENABLED` | `false` | Master toggle — enables the public `/api/v1/f/{key}` ingest endpoint and the messages routes |
+| `POSTA_MESSAGES_ENABLED` | `false` | Master toggle — enables the public `/api/v1/f/{key}` ingest endpoint and the messages routes. Set it on a separate worker too: it sends the notifications and webhooks |
 | `POSTA_MESSAGES_MAX_BODY_BYTES` | `65536` | Max submission body size in bytes (each form can lower it) |
 | `POSTA_MESSAGES_MAX_ATTACH_SIZE` | `5242880` | Max per-attachment size in bytes (attachments are off per form by default) |
 | `POSTA_MESSAGES_IP_RATE_LIMIT` | `20` | Per-IP submissions per window (`0` disables — leaves a public endpoint unthrottled) |
@@ -198,7 +198,7 @@ Where email attachments are stored. Leave `POSTA_BLOB_PROVIDER` empty to disable
 
 | Variable | Default | Description |
 |---|---|---|
-| `POSTA_CHAT_ENABLED` | `false` | Master toggle — enables the public `/api/v1/chat/{key}` API, the `/widget/v1/posta-chat.js` script, and the chat routes |
+| `POSTA_CHAT_ENABLED` | `false` | Master toggle — enables the public `/api/v1/chat/{key}` API, the `/widget/v1/posta-chat.js` script, and the chat routes. Set it on a separate worker too: it sends the follow-up emails, team alerts and chat webhooks |
 | `POSTA_CHAT_MAX_STREAMS` | `5000` | Visitor streams one server process holds open; over it, widgets fall back to polling every 10 seconds |
 | `POSTA_CHAT_MAX_MESSAGE_BYTES` | `4096` | Largest chat message in bytes (each widget can lower it) |
 | `POSTA_CHAT_IP_RATE_LIMIT` | `60` | Per-IP conversation starts per hour, checked in memory before the Redis quotas (`0` disables) |
