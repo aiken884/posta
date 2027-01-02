@@ -6,7 +6,7 @@ description: Put a Posta form on your website with plain HTML or JavaScript
 
 # Embedding a Form
 
-The **Embed** tab of a form gives you paste-ready code. The website widget is the quickest option; the HTML and JavaScript variants further down post to the same endpoint if you want full control over the markup.
+The **Share & embed** tab of a form gives you paste-ready code. The website widget is the quickest option; the HTML and JavaScript variants further down post to the same endpoint if you want full control over the markup.
 
 ## Website widget
 
@@ -17,7 +17,7 @@ Paste two lines where the form should appear:
 <script src="https://posta.example.com/widget/v1/posta-form.js" async></script>
 ```
 
-The script renders a styled, accessible contact form, fills in the honeypot and nonce for you, and shows the result in place. The **Embed** tab has a builder that writes these two lines with your options filled in.
+The script renders a styled, accessible contact form, fills in the honeypot and nonce for you, and shows the result in place. The **Share & embed** tab has a builder that writes these two lines with your options filled in.
 
 The widget reads the form's settings when the page loads, so changing the honeypot field, turning the nonce on, or pausing the form takes effect without editing your site. A paused form shows *"This form is not accepting messages right now."* instead of the fields.
 

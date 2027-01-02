@@ -16,7 +16,7 @@ Messages are off by default.
 
 | Variable | Default | Description |
 |----------|---------|-------------|
-| `POSTA_MESSAGES_ENABLED` | `false` | Master switch for the feature and the public ingest endpoint. |
+| `POSTA_MESSAGES_ENABLED` | `false` | Master switch for the feature and the public ingest endpoint. If you run a separate worker, set it there too. |
 | `POSTA_MESSAGES_MAX_BODY_BYTES` | `65536` | Maximum submission body size. Each form can lower it. |
 | `POSTA_MESSAGES_MAX_ATTACH_SIZE` | `5242880` (5 MiB) | Maximum size of a single uploaded file. Attachments are off per form by default. |
 | `POSTA_MESSAGES_IP_RATE_LIMIT` | `20` | Submissions allowed per IP per window. `0` disables the limiter. |
@@ -56,7 +56,7 @@ website form  ──►  POST /api/v1/f/{public_key}  ──►  scan  ──►
 3. The scanner produces a score and an action — `allow`, `flag`, `quarantine`, or `reject`.
 4. The message is stored. Rejected messages are never notified, never dispatched, and hidden from the inbox.
 5. Notification and webhook dispatch happen asynchronously so a slow mailbox never delays the visitor's response.
-6. An operator opens the message in the dashboard and writes a reply. It is sent through the normal email pipeline, so delivery status, opens, and bounces show up in the email log.
+6. An operator opens the message in the dashboard and writes a reply. It is sent through the normal email pipeline, so delivery status and bounces show up in the email log.
 
 ## Response contract
 
